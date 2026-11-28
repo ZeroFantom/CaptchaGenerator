@@ -1,3 +1,5 @@
+> **Fork notice:** This repository is a fork of [bezzad/CaptchaGenerator](https://github.com/bezzad/CaptchaGenerator). The upstream README is retained below. The original project and package belong to their respective authors; local contributions have not yet been verified.
+
 [![.NET Windows x64](https://github.com/bezzad/CaptchaGenerator/actions/workflows/dotnet-windows.yml/badge.svg)](https://github.com/bezzad/CaptchaGenerator/actions/workflows/dotnet-windows.yml)
 [![.NET Ubuntu x64](https://github.com/bezzad/CaptchaGenerator/actions/workflows/dotnet-ubuntu.yml/badge.svg)](https://github.com/bezzad/CaptchaGenerator/actions/workflows/dotnet-ubuntu.yml)
 [![NuGet](https://img.shields.io/nuget/dt/Captcha.Net.svg)](https://www.nuget.org/packages/Captcha.Net)
