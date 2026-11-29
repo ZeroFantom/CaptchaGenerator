@@ -1,4 +1,4 @@
-> **Fork notice:** This repository is a fork of [bezzad/CaptchaGenerator](https://github.com/bezzad/CaptchaGenerator). The upstream README is retained below. The original project and package belong to their respective authors; local contributions have not yet been verified.
+> Этот репозиторий — форк [bezzad/CaptchaGenerator](https://github.com/bezzad/CaptchaGenerator). Пакет и исходный проект принадлежат их авторам. Локальный вклад ещё предстоит сверить с оригиналом.
 
 [![.NET Windows x64](https://github.com/bezzad/CaptchaGenerator/actions/workflows/dotnet-windows.yml/badge.svg)](https://github.com/bezzad/CaptchaGenerator/actions/workflows/dotnet-windows.yml)
 [![.NET Ubuntu x64](https://github.com/bezzad/CaptchaGenerator/actions/workflows/dotnet-ubuntu.yml/badge.svg)](https://github.com/bezzad/CaptchaGenerator/actions/workflows/dotnet-ubuntu.yml)
@@ -8,23 +8,22 @@
 [![Generic badge](https://img.shields.io/badge/support-.Net_6-blue.svg)](https://github.com/bezzad/CaptchaGenerator)
 
 # Captcha Generator .Net
-Captcha Generator is a simple cross-platform library for generating image captcha.
+Кроссплатформенная библиотека .NET для создания изображений CAPTCHA.
 
-## Features
+## Возможности
 
-- Simple & Cross-Platform
-- Compatible with Linux and Windows
-- Compatible with Docker images based on Linux :)      
+- Поддержка Linux и Windows.
+- Совместимость с Docker-образами на базе Linux по документации исходного пакета.
 
-## Installing via [NuGet](https://www.nuget.org/packages/Downloader)
+## Установка через [NuGet](https://www.nuget.org/packages/Captcha.Net)
 
     PM> Install-Package Captcha.Net
 
-## Installing via the .NET Core command line interface
+## Установка через командную строку .NET
 
     dotnet add package Captcha.Net
 
-## Usage:
+## Пример использования
 ```csharp
 using Captcha.Net;
 
