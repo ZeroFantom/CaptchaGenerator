@@ -44,3 +44,5 @@ namespace ConsoleAppSample
 }
 
 ```
+
+[Условия использования материалов](LICENSE)
